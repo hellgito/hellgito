@@ -1,1 +1,4 @@
-<a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/9FdgRKv2/Eito-Extermination-Complete.gif' border='0' alt='Eito-Extermination-Complete'></a>
+<div align="center">
+<img
+src="https://i.postimg.cc/bvpzXnFY/Picsart-26 -11-21-21-08-56-019.png" width="160" height="100"
+</div>
